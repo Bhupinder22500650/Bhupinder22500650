@@ -33,13 +33,13 @@
 ## 🌐 Frontend
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
 </p>
 
 ## ⚙️ Backend
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,php" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,php" />
 </p>
 
 ## 🗄️ Databases
@@ -51,51 +51,6 @@
 ## 🛠️ Tools & Platforms
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,jira" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,jira" />
 </p>
 
-# 🚀 Goals For 2026
-
-* Build production-level full stack applications
-* Get a Junior Developer role in New Zealand
-* Improve backend and cloud skills
-* Learn AWS & DevOps fundamentals
-* Contribute to open-source projects
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Bhupinder22500650&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhupinder22500650&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Bhupinder22500650&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Bhupinder22500650&theme=tokyonight&row=1&column=6"/>
-
-</p>
-
----
-
-# ✨ Quote I Follow
-
-> "Consistency beats motivation."
