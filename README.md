@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Bhupinder Singh
 
-💻 Full Stack Developer passionate about building modern web applications
-🎯 Actively looking for Junior Developer / IT roles in New Zealand
-📚 Currently improving backend, APIs, cloud technologies, and scalable systems
-💬 Ask me about web development, UI/UX, and full-stack projects
-⚡ Fun fact: I focus on learning by building real-world projects
+💻 Full Stack Developer passionate about building modern web applications<br>
+🎯 Actively looking for Junior Developer / IT roles in New Zealand<br>
+📚 Currently improving backend, APIs, cloud technologies, and scalable systems<br>
+💬 Ask me about web development, UI/UX, and full-stack projects<br>
+⚡ Fun fact: I focus on learning by building real-world projects<br>
 
 ---
 
@@ -20,7 +20,7 @@
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://bhupindersingh007.github.io/" target="_blank">
+<a href="https://bhupindersingh-portfolio.vercel.app/" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
@@ -53,19 +53,6 @@
 <p align="left">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,jira" />
 </p>
-
----
-
-# 📚 Currently Learning
-
-* Backend Architecture
-* REST APIs
-* Cloud Computing
-* Authentication & Security
-* CI/CD Pipelines
-* Full Stack Deployment
-
----
 
 # 🚀 Goals For 2026
 
