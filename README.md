@@ -1,11 +1,10 @@
-```md id="4t9h2q"
 # 👋 Hi, I'm Bhupinder Singh
 
-💻 Full Stack Developer passionate about building modern web applications  
-🎯 Actively looking for Junior Developer / IT roles in New Zealand  
-📚 Currently improving backend, APIs, cloud technologies, and scalable systems  
-💬 Ask me about web development, UI/UX, and full-stack projects  
-⚡ Fun fact: I focus on learning by building real-world projects  
+💻 Full Stack Developer passionate about building modern web applications
+🎯 Actively looking for Junior Developer / IT roles in New Zealand
+📚 Currently improving backend, APIs, cloud technologies, and scalable systems
+💬 Ask me about web development, UI/UX, and full-stack projects
+⚡ Fun fact: I focus on learning by building real-world projects
 
 ---
 
@@ -32,21 +31,25 @@
 # 💻 Tech Stack
 
 ## 🌐 Frontend
+
 <p align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite" />
 </p>
 
 ## ⚙️ Backend
+
 <p align="left">
 <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,php" />
 </p>
 
 ## 🗄️ Databases
+
 <p align="left">
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,firebase" />
 </p>
 
 ## 🛠️ Tools & Platforms
+
 <p align="left">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,jira" />
 </p>
@@ -55,22 +58,22 @@
 
 # 📚 Currently Learning
 
-- Backend Architecture
-- REST APIs
-- Cloud Computing
-- Authentication & Security
-- CI/CD Pipelines
-- Full Stack Deployment
+* Backend Architecture
+* REST APIs
+* Cloud Computing
+* Authentication & Security
+* CI/CD Pipelines
+* Full Stack Deployment
 
 ---
 
 # 🚀 Goals For 2026
 
-- Build production-level full stack applications
-- Get a Junior Developer role in New Zealand
-- Improve backend and cloud skills
-- Learn AWS & DevOps fundamentals
-- Contribute to open-source projects
+* Build production-level full stack applications
+* Get a Junior Developer role in New Zealand
+* Improve backend and cloud skills
+* Learn AWS & DevOps fundamentals
+* Contribute to open-source projects
 
 ---
 
@@ -109,5 +112,3 @@
 # ✨ Quote I Follow
 
 > "Consistency beats motivation."
-
-```
